@@ -1,6 +1,6 @@
 # kenso8988-seo.github.io
 
-서현종이 직접 만든 도구와 콘텐츠를 모은 허브 페이지입니다.
+쉽게 쓰는 디지털이 직접 만든 도구와 콘텐츠를 모은 허브 페이지입니다.
 
 - 스마트 계산기 5종: https://kenso8988-seo.github.io/smart-calc-kr/
 - 데일리 뉴스 브리핑: https://kenso8988-seo.github.io/dailynews/
