@@ -1,0 +1,177 @@
+/* 쉽게 쓰는 디지털 작업실 — 가이드 공통 스타일 (허브와 같은 색·타이포 사용) */
+:root{
+  --navy:#0f1b33; --navy-2:#17264a; --line:#24365f;
+  --bg:#f6f8fc; --card:#ffffff; --text:#1b2436; --muted:#5c6b83;
+  --blue:#2563eb; --blue-soft:#e8efff; --green:#16a34a; --orange:#ea580c; --red:#dc2626;
+  --border:#e3e9f4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text); line-height:1.78;
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  -webkit-text-size-adjust:100%;
+  word-break:keep-all;
+}
+a{color:var(--blue)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.wrap-wide{max-width:980px;margin:0 auto;padding:0 20px}
+
+/* 상단 */
+header.gh{
+  background:linear-gradient(160deg,#0f1b33 0%,#16264a 55%,#1d3a6b 100%);
+  color:#eef2f9; padding:34px 0 30px; border-bottom:1px solid var(--line);
+}
+header.gh .crumb{font-size:.84rem; color:#b9c8e2; margin:0 0 16px; display:flex; flex-wrap:wrap; gap:6px}
+header.gh .crumb a{color:#cfe0ff; text-decoration:none; border-bottom:1px solid rgba(207,224,255,.35)}
+header.gh .crumb a:hover{color:#fff; border-color:#fff}
+header.gh .tag{
+  display:inline-block; font-size:.76rem; letter-spacing:.04em; font-weight:600;
+  background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22);
+  color:#dbe6ff; padding:4px 10px; border-radius:999px; margin:0 0 12px;
+}
+header.gh h1{font-size:1.78rem; line-height:1.4; margin:0 0 12px; letter-spacing:-.01em}
+header.gh p.lede{margin:0 0 14px; color:#c3d0e6; font-size:1rem; max-width:44em}
+header.gh .meta{margin:0; font-size:.84rem; color:#a9bada}
+header.gh .meta a{color:#cfe0ff; text-decoration:none; border-bottom:1px solid rgba(207,224,255,.35)}
+
+/* 본문 */
+main{padding:34px 0 56px}
+article.post{
+  background:var(--card); border:1px solid var(--border); border-radius:18px;
+  padding:32px 28px 30px; box-shadow:0 1px 2px rgba(16,32,64,.05);
+}
+article.post > section + section{margin-top:34px}
+h2{font-size:1.24rem; margin:0 0 10px; letter-spacing:-.01em; line-height:1.5}
+h3{font-size:1.04rem; margin:24px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:0 0 7px}
+strong{font-weight:700}
+.small{font-size:.9rem; color:var(--muted)}
+hr{border:0; border-top:1px solid var(--border); margin:28px 0}
+
+/* 강조 상자 */
+.callout{
+  background:#f2f6ff; border:1px solid #d7e3fb; border-left:4px solid var(--blue);
+  border-radius:12px; padding:14px 16px; margin:0 0 18px; font-size:.95rem; color:#2c3d61;
+}
+.callout.warn{background:#fff7ed; border-color:#fed7aa; border-left-color:var(--orange); color:#7c3a10}
+.callout.check{background:#f0fdf4; border-color:#bbf7d0; border-left-color:var(--green); color:#14532d}
+.callout p:last-child{margin-bottom:0}
+.callout strong{color:inherit}
+
+/* 표 */
+.table-wrap{overflow-x:auto; margin:0 0 18px; -webkit-overflow-scrolling:touch}
+table{border-collapse:collapse; width:100%; font-size:.92rem; min-width:480px}
+caption{caption-side:top; text-align:left; font-size:.84rem; color:var(--muted); padding-bottom:6px}
+th,td{border:1px solid var(--border); padding:9px 11px; text-align:left; vertical-align:top}
+thead th{background:#f2f6ff; font-weight:600; color:#27406e}
+tbody th{background:#fafcff; font-weight:600}
+td.num,th.num{text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums}
+tr.total td{background:#f7faff; font-weight:700}
+
+/* 계산 예시 */
+.example{
+  border:1px solid var(--border); border-radius:14px; padding:18px 18px 4px;
+  background:#fcfdff; margin:0 0 20px;
+}
+.example h3{margin-top:0}
+.example .given{font-size:.92rem; color:var(--muted); margin:0 0 12px}
+
+/* 단계 */
+ol.steps{counter-reset:step; list-style:none; padding-left:0}
+ol.steps > li{
+  counter-increment:step; position:relative; padding-left:38px; margin-bottom:12px;
+}
+ol.steps > li::before{
+  content:counter(step); position:absolute; left:0; top:2px;
+  width:26px; height:26px; border-radius:50%; background:var(--blue-soft); color:var(--blue);
+  font-size:.82rem; font-weight:700; display:grid; place-items:center;
+}
+
+/* FAQ */
+section.faq details{
+  border:1px solid var(--border); border-radius:12px; padding:12px 16px; margin-bottom:10px; background:#fff;
+}
+section.faq summary{font-weight:600; cursor:pointer; list-style:none}
+section.faq summary::-webkit-details-marker{display:none}
+section.faq summary::before{content:"Q. "; color:var(--blue); font-weight:700}
+section.faq details[open] summary{margin-bottom:8px}
+section.faq details p{margin:0; color:#33415c; font-size:.95rem}
+
+/* 계산기 안내 */
+.cta{
+  margin-top:36px; background:linear-gradient(150deg,#0f1b33,#1d3a6b); color:#eef2f9;
+  border-radius:16px; padding:24px 22px;
+}
+.cta h2{color:#fff; font-size:1.1rem; margin:0 0 6px}
+.cta p{color:#c3d0e6; font-size:.94rem; margin:0 0 14px}
+.cta a.btn{
+  display:inline-block; background:#fff; color:#12234a; text-decoration:none;
+  font-weight:700; font-size:.94rem; padding:11px 18px; border-radius:10px;
+}
+.cta a.btn:hover{background:#e8efff}
+.cta a.sub{color:#cfe0ff; font-size:.88rem; margin-left:12px; text-decoration:none; border-bottom:1px solid rgba(207,224,255,.4)}
+
+/* 면책 */
+p.disclaimer{
+  margin-top:28px; font-size:.86rem; color:var(--muted);
+  background:#f7f9fd; border:1px solid var(--border); border-radius:12px; padding:14px 16px;
+}
+
+/* 관련 가이드 */
+nav.related{margin-top:32px}
+nav.related h2{font-size:1.05rem; margin-bottom:12px}
+nav.related ul{list-style:none; padding:0; display:grid; gap:10px; grid-template-columns:1fr}
+@media(min-width:640px){ nav.related ul{grid-template-columns:1fr 1fr} }
+nav.related a{
+  display:block; text-decoration:none; color:inherit; background:#fff;
+  border:1px solid var(--border); border-radius:12px; padding:13px 15px;
+}
+nav.related a:hover, nav.related a:focus-visible{border-color:#bcd0f5; background:#fafcff}
+nav.related strong{display:block; font-size:.96rem; color:var(--text)}
+nav.related span{display:block; font-size:.84rem; color:var(--muted); margin-top:3px}
+
+/* 가이드 목록 */
+ul.guide-cards{list-style:none; padding:0; margin:0; display:grid; gap:16px; grid-template-columns:1fr}
+@media(min-width:720px){ ul.guide-cards{grid-template-columns:1fr 1fr} }
+ul.guide-cards li a{
+  display:flex; flex-direction:column; height:100%; text-decoration:none; color:inherit;
+  background:#fff; border:1px solid var(--border); border-radius:16px; padding:18px 18px 16px;
+  box-shadow:0 1px 2px rgba(16,32,64,.05);
+  transition:transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+}
+ul.guide-cards li a:hover, ul.guide-cards li a:focus-visible{
+  transform:translateY(-2px); border-color:#bcd0f5; box-shadow:0 8px 22px rgba(16,32,64,.1);
+}
+ul.guide-cards .kicker{font-size:.76rem; font-weight:700; color:var(--blue); letter-spacing:.03em}
+ul.guide-cards strong{display:block; font-size:1.04rem; margin:6px 0 6px; line-height:1.45}
+ul.guide-cards p.desc{margin:0; font-size:.92rem; color:#40506b}
+ul.guide-cards .more{margin-top:12px; font-size:.86rem; font-weight:600; color:var(--blue)}
+ul.guide-cards .more::after{content:" →"}
+
+/* 하단 */
+footer.gf{background:var(--navy); color:#aebcd6; font-size:.87rem; padding:28px 0 38px; margin-top:16px}
+footer.gf a{color:#cfdcf2; text-decoration:none}
+footer.gf a:hover{text-decoration:underline}
+footer.gf .row{display:flex; flex-wrap:wrap; gap:8px 18px; margin-bottom:10px}
+footer.gf p{margin:0}
+.skip{position:absolute; left:-9999px}
+.skip:focus{left:8px; top:8px; background:#fff; color:#000; padding:8px 12px; border-radius:8px; z-index:9}
+
+/* 목차 */
+nav.toc{
+  background:#f7f9fd; border:1px solid var(--border); border-radius:14px; padding:16px 18px; margin:0 0 28px;
+}
+nav.toc p.toc-title{margin:0 0 8px; font-size:.84rem; font-weight:700; color:var(--muted); letter-spacing:.04em}
+nav.toc ol{margin:0; padding-left:20px; font-size:.93rem}
+nav.toc li{margin:0 0 5px}
+nav.toc a{text-decoration:none}
+nav.toc a:hover{text-decoration:underline}
+
+@media(max-width:560px){
+  article.post{padding:24px 18px 24px; border-radius:14px}
+  header.gh h1{font-size:1.5rem}
+  body{line-height:1.75}
+}

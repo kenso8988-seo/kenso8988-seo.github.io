@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대출이자 계산법 — 원리금균등·원금균등·만기일시 비교와 총이자 | 쉽게 쓰는 디지털</title>
+<meta name="description" content="3억원 대출을 연 4.5% 30년으로 빌릴 때 상환방식별 월 상환액과 총이자를 비교했습니다. 원리금균등 월 152만원·총이자 2억4,722만원, 원금균등 총이자 2억306만원, 만기일시 총이자 4억500만원. 기간과 금리 1%p가 만드는 차이, 중도상환과 금리인하요구권 활용법까지 정리했습니다.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="쉽게 쓰는 디지털">
+<meta name="theme-color" content="#0f1b33">
+<meta name="google-adsense-account" content="ca-pub-7542518213724511">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7542518213724511" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://kenso8988-seo.github.io/guides/loan-interest.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="쉽게 쓰는 디지털 작업실">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="대출이자 계산법 — 상환방식 세 가지와 총이자 비교">
+<meta property="og:description" content="원리금균등·원금균등·만기일시의 월 상환액과 총이자를 실제 숫자로 비교했습니다.">
+<meta property="og:url" content="https://kenso8988-seo.github.io/guides/loan-interest.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='45' font-size='32' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E3%85%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/guides/guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "대출이자 계산법 — 원리금균등·원금균등·만기일시 비교와 총이자",
+      "description": "상환방식별 월 상환액과 총이자, 기간과 금리에 따른 차이, 중도상환과 금리인하요구권 활용법을 정리한 가이드입니다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": { "@type": "Organization", "name": "쉽게 쓰는 디지털" },
+      "publisher": { "@type": "Organization", "name": "쉽게 쓰는 디지털" },
+      "mainEntityOfPage": "https://kenso8988-seo.github.io/guides/loan-interest.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "쉽게 쓰는 디지털 작업실", "item": "https://kenso8988-seo.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "가이드", "item": "https://kenso8988-seo.github.io/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "대출이자", "item": "https://kenso8988-seo.github.io/guides/loan-interest.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "원리금균등과 원금균등 중 총이자가 적은 쪽은 어디인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "원금균등입니다. 원금을 매달 같은 금액으로 갚아 대출 잔액이 빠르게 줄기 때문입니다. 3억원을 연 4.5% 30년으로 빌리면 원리금균등의 총이자는 2억 4,722만원, 원금균등은 2억 306만원으로 4,416만원 차이가 납니다. 대신 원금균등은 첫 달 상환액이 195만 8천원으로 원리금균등 152만원보다 많습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "만기일시상환은 어떻게 계산하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "기간 동안 이자만 내고 만기에 원금을 한꺼번에 갚습니다. 매달 이자는 원금 × 연이율 ÷ 12이고, 마지막 달에는 원금과 그 달 이자를 함께 갚습니다. 3억원, 연 4.5%라면 매달 112만 5천원의 이자를 내고 마지막에 3억 112만 5천원을 갚는 구조입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "대출 기간을 줄이면 이자가 얼마나 줄어드나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "3억원, 연 4.5%, 원리금균등 기준으로 30년의 총이자는 2억 4,722만원, 20년은 1억 5,551만원입니다. 기간을 10년 줄이면 월 상환액은 152만원에서 190만원으로 38만원 늘지만 총이자는 9,171만원 줄어듭니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "중도상환수수료는 얼마인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "상품과 은행마다 다르며, 통상 3년 이내에 중도상환하면 상환금액의 0.7~1.4% 안팎을 수수료로 냅니다. 3년이 지나면 면제되는 상품이 많습니다. 1,000만원을 중도상환할 때 수수료 1%라면 10만원이며, 남은 기간에 아끼는 이자와 비교해 판단해야 합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "계산 결과와 은행 안내 금액이 다른 이유는 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "이 계산기는 입력한 금리가 만기까지 같다고 가정하고, 인지세·근저당 설정비·중도상환수수료·보증료를 빼고 계산합니다. 변동금리 상품은 기준금리가 바뀔 때마다 상환액이 달라지고, 실제 대출은 상환일과 이자 계산 방식(일 단위 계산)에 따라 몇천원 단위의 차이가 납니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="gh">
+  <div class="wrap">
+    <p class="crumb"><a href="/">쉽게 쓰는 디지털 작업실</a> › <a href="/guides/">가이드</a> › <span>대출이자</span></p>
+    <p class="tag">대출 · 상환</p>
+    <h1>대출이자 계산법</h1>
+    <p class="lede">같은 3억원, 같은 금리라도 갚는 방식에 따라 총이자가 4,400만원 넘게 차이 납니다. 세 가지 상환방식의 구조와 실제 숫자, 기간과 금리가 만드는 차이, 이자를 줄이는 현실적인 방법을 정리했습니다.</p>
+    <p class="meta">2026년 12월 16일 정리 · 읽는 시간 약 9분 · <a href="https://kenso8988-seo.github.io/smart-calc-kr/#loan">대출이자 계산기 열기</a></p>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <article class="post">
+
+      <nav class="toc" aria-label="목차">
+        <p class="toc-title">이 글의 순서</p>
+        <ol>
+          <li><a href="#method">상환방식 세 가지</a></li>
+          <li><a href="#formula">계산 공식</a></li>
+          <li><a href="#compare">3억원·4.5%·30년 비교</a></li>
+          <li><a href="#term">기간이 만드는 차이</a></li>
+          <li><a href="#rate">금리 1%포인트의 무게</a></li>
+          <li><a href="#reduce">총이자를 줄이는 방법</a></li>
+          <li><a href="#hidden">대출 비교할 때 볼 숨은 비용</a></li>
+          <li><a href="#faq">자주 묻는 질문</a></li>
+        </ol>
+      </nav>
+
+      <section id="method">
+        <h2>1. 상환방식 세 가지</h2>
+        <p>대출 상환방식은 '매달 얼마를, 어떻게 갚는지'를 정하는 약속입니다. 방식에 따라 매달 나가는 돈과 총이자가 크게 달라집니다.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">방식</th><th scope="col">갚는 구조</th><th scope="col">특징</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>원리금균등</strong></td><td>매달 원금과 이자를 합친 총액이 같음</td><td>생활비 계획을 세우기 쉽고 가장 많이 쓰이는 방식. 초기에는 이자 비중이 크고 후반에는 원금 비중이 커집니다.</td></tr>
+              <tr><td><strong>원금균등</strong></td><td>매달 갚는 원금이 같음</td><td>초기 상환 부담이 크지만 원금이 빨리 줄어 총이자가 가장 적습니다.</td></tr>
+              <tr><td><strong>만기일시</strong></td><td>기간 중 이자만 내고 만기에 원금 상환</td><td>월 부담은 가장 적지만 총이자가 가장 많고, 만기에 목돈을 마련해야 합니다.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="formula">
+        <h2>2. 계산 공식</h2>
+        <div class="callout">
+          <p><strong>원리금균등 월 상환액</strong> = 원금 × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</p>
+          <p><strong>원금균등</strong> — 매달 원금 ÷ n에 남은 잔액의 이자를 더함. 총이자 = 원금 × r × (n + 1) ÷ 2</p>
+          <p><strong>만기일시</strong> — 매달 이자 = 원금 × r, 마지막 달에 원금 + 이자. 총이자 = 원금 × r × n</p>
+          <p>r은 월이율(연이율 ÷ 12), n은 총 개월 수입니다.</p>
+        </div>
+        <p>원리금균등 공식에서 (1 + r)<sup>n</sup>은 '매달 붙은 이자가 다시 이자를 낳는' 복리 효과를 반영합니다. 그래서 같은 원금과 금리라도 기간이 길어질수록 이자 총액이 급격히 늘어납니다.</p>
+      </section>
+
+      <section id="compare">
+        <h2>3. 3억원·4.5%·30년 비교</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>대출원금 3억원, 연 4.5%, 30년(360개월)</caption>
+            <thead>
+              <tr><th scope="col">항목</th><th scope="col" class="num">원리금균등</th><th scope="col" class="num">원금균등</th><th scope="col" class="num">만기일시</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>월 상환액(평균)</td><td class="num">1,520,056원</td><td class="num">1,397,396원</td><td class="num">1,125,000원</td></tr>
+              <tr><td>첫 달 상환액</td><td class="num">1,520,056원</td><td class="num">1,958,333원</td><td class="num">1,125,000원</td></tr>
+              <tr><td>마지막 달 상환액</td><td class="num">1,520,056원</td><td class="num">836,458원</td><td class="num">301,125,000원</td></tr>
+              <tr><td>총 이자</td><td class="num">247,220,135원</td><td class="num">203,062,500원</td><td class="num">405,000,000원</td></tr>
+              <tr><td>총 상환액</td><td class="num">547,220,135원</td><td class="num">503,062,500원</td><td class="num">705,000,000원</td></tr>
+              <tr class="total"><td>원금 대비 이자 비율</td><td class="num">82.4%</td><td class="num">67.7%</td><td class="num">135.0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>3억원을 빌려 30년 동안 갚으면 이자로만 2억~4억원을 냅니다. 원리금균등과 원금균등의 차이는 4,416만원입니다. 원금균등은 첫 달 195만 8천원을 내야 해서 초기 부담이 크지만, 시간이 지날수록 상환액이 줄어 마지막 달에는 83만 6천원이 됩니다.</p>
+        <p>만기일시는 매달 112만 5천원만 내면 되어 가장 편해 보이지만, 총이자가 4억 500만원으로 원금을 넘고 마지막 달에 3억 112만 5천원을 한 번에 갚아야 합니다. 만기 시점에 그 돈을 마련할 계획이 없다면 사실상 선택하기 어려운 방식입니다. 보통은 만기 연장을 반복하다가 원금 상환 부담이 커지는 구조가 됩니다.</p>
+
+        <h3>다른 조건도 비교해 봅니다 — 2억원·4%·20년</h3>
+        <div class="table-wrap">
+          <table>
+            <caption>대출원금 2억원, 연 4.0%, 20년(240개월)</caption>
+            <thead>
+              <tr><th scope="col">항목</th><th scope="col" class="num">원리금균등</th><th scope="col" class="num">원금균등</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>월 상환액(평균)</td><td class="num">1,211,961원</td><td class="num">1,168,056원</td></tr>
+              <tr><td>총 이자</td><td class="num">90,870,558원</td><td class="num">80,333,333원</td></tr>
+              <tr class="total"><td>차이</td><td class="num">—</td><td class="num">1,053만원 절감</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>금액이 3억원에서 2억원으로 줄고 기간이 20년으로 짧아지면 총이자 차이는 1,053만원으로 작아집니다. 반대로 대출이 크고 기간이 길수록 상환방식 선택의 무게가 커집니다. 지금 받으려는 대출이 어느 쪽에 가까운지 먼저 가늠해 보세요.</p>
+      </section>
+
+      <section id="term">
+        <h2>4. 기간이 만드는 차이</h2>
+        <p>금리보다 총이자에 더 큰 영향을 주는 것이 기간입니다. 같은 3억원, 연 4.5%, 원리금균등 기준입니다.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">기간</th><th scope="col" class="num">월 상환액</th><th scope="col" class="num">총이자</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>15년</td><td class="num">2,294,980원</td><td class="num">113,096,376원</td></tr>
+              <tr><td>20년</td><td class="num">1,897,948원</td><td class="num">155,507,551원</td></tr>
+              <tr><td>25년</td><td class="num">1,667,497원</td><td class="num">200,249,230원</td></tr>
+              <tr class="total"><td>30년</td><td class="num">1,520,056원</td><td class="num">247,220,135원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>30년과 20년을 비교하면 월 상환액 차이는 37만 8천원인데, 총이자 차이는 9,171만원입니다. 매달 38만원을 아끼려고 9,171만원을 더 내는 셈입니다. 반대로 기간을 줄이면 매달 부담이 늘어 다른 소비나 비상금이 줄어들 수 있으니, 월 상환액이 소득의 일정 비율(보통 30% 이내)을 넘지 않는 선에서 기간을 정하는 것이 현실적입니다.</p>
+      </section>
+
+      <section id="rate">
+        <h2>5. 금리 1%포인트의 무게</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>3억원, 30년, 원리금균등</caption>
+            <thead>
+              <tr><th scope="col">연이율</th><th scope="col" class="num">월 상환액</th><th scope="col" class="num">총이자</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>3.5%</td><td class="num">1,347,134원</td><td class="num">184,968,263원</td></tr>
+              <tr><td>4.5%</td><td class="num">1,520,056원</td><td class="num">247,220,135원</td></tr>
+              <tr class="total"><td>5.5%</td><td class="num">1,703,367원</td><td class="num">313,212,121원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>금리 1%포인트 차이는 월 17~18만원, 총이자로는 6,200만~6,600만원 차이입니다. 대출을 받을 때 금리 비교를 몇 시간 더 하는 것이 이 정도 차이를 만든다면 충분히 할 만한 일입니다. 변동금리와 고정금리 중 무엇이 유리한지도 결국 이 차이를 얼마나 감당할 수 있는지의 문제입니다.</p>
+      </section>
+
+      <section id="reduce">
+        <h2>6. 총이자를 줄이는 방법</h2>
+        <ol class="steps">
+          <li><strong>여유 자금이 생기면 중도상환을 검토합니다.</strong> 남은 기간에 아끼는 이자와 중도상환수수료를 비교합니다. 금리가 높고 남은 기간이 길수록 중도상환이 유리합니다. 1,000만원을 중도상환할 때 금리 4.5%로 24개월이 남았다면 절감 이자는 약 90만원, 수수료가 1%라면 10만원이므로 이득입니다.</li>
+          <li><strong>금리 인하 요구권을 확인합니다.</strong> 취업·승진·소득 증가, 재직 기간, 신용등급 상승 등이 있으면 금리 인하를 요구할 수 있습니다. 요구할 수 있는 시점과 조건은 상품 약관에 정해져 있습니다.</li>
+          <li><strong>대환대출을 비교합니다.</strong> 다른 금융기관의 더 낮은 금리로 갈아타는 방법입니다. 인지세·설정비 같은 부대비용과 기존 대출의 중도상환수수료를 합쳐 실제로 이득인지 계산해야 합니다.</li>
+          <li><strong>기간을 줄이되 무리하지 않습니다.</strong> 위 표처럼 기간 10년 단축은 총이자 9,000만원대 절감 효과가 있지만, 월 부담이 커져 비상금이 없어지면 오히려 위험합니다.</li>
+        </ol>
+        <div class="callout check">
+          <p>중도상환은 보통 <strong>이자가 많이 붙는 앞부분</strong>에 할수록 효과가 큽니다. 같은 1,000만원을 상환해도 대출 초기에 넣으면 남은 원금이 그만큼 오래 줄어 있어 절감액이 커집니다.</p>
+        </div>
+      </section>
+
+      <section id="hidden">
+        <h2>7. 대출 비교할 때 볼 숨은 비용</h2>
+        <p>금리만 보고 고르면 실제 비용을 놓칠 수 있습니다. 다음 항목을 함께 확인하세요.</p>
+        <ul>
+          <li><strong>인지세</strong> — 대출금액에 따라 정해지며 1억원 초과 10억원 이하는 20만원이고, 금융기관과 절반씩 부담합니다.</li>
+          <li><strong>근저당권 설정비</strong> — 담보 대출이면 채권최고액에 비례한 등기 비용이 듭니다. 수십만원 수준이며 은행이 지원하는 경우도 있습니다.</li>
+          <li><strong>중도상환수수료</strong> — 상환 시점과 금액에 따라 달라지고, 3년이 지나면 면제되는 상품이 많습니다. 갈아타기를 고려한다면 반드시 확인해야 합니다.</li>
+          <li><strong>보증료·취급수수료</strong> — 전세자금대출 등에서 보증기관 보증료가 붙을 수 있습니다.</li>
+          <li><strong>변동금리의 조정 주기</strong> — 6개월·1년 등 주기가 짧을수록 금리 변화에 민감합니다. 계산기는 금리가 변하지 않는다고 가정하므로, 금리 상승 시나리오를 따로 계산해 보는 것이 좋습니다.</li>
+        </ul>
+        <p>총부채원리금상환비율(DSR) 같은 규제로 실제 대출 한도가 계산 결과와 다를 수 있습니다. 한도는 금융기관 심사에서 확정되므로, 이 계산기는 상환 계획을 세우는 용도로 쓰는 것이 맞습니다.</p>
+      </section>
+
+      <section id="faq" class="faq">
+        <h2>8. 자주 묻는 질문</h2>
+        <details>
+          <summary>원리금균등과 원금균등 중 총이자가 적은 쪽은 어디인가요?</summary>
+          <p>원금균등입니다. 3억원, 연 4.5%, 30년 기준으로 원리금균등 총이자 2억 4,722만원, 원금균등 2억 306만원으로 4,416만원 차이가 납니다. 대신 첫 달 상환액이 195만 8천원으로 더 많습니다.</p>
+        </details>
+        <details>
+          <summary>만기일시상환은 어떻게 계산하나요?</summary>
+          <p>매달 원금 × 연이율 ÷ 12의 이자만 내고 만기에 원금을 갚습니다. 3억원, 4.5%라면 매달 112만 5천원을 내고 마지막 달에 3억 112만 5천원을 냅니다.</p>
+        </details>
+        <details>
+          <summary>대출 기간을 줄이면 이자가 얼마나 줄어드나요?</summary>
+          <p>3억원, 4.5%, 원리금균등 기준으로 30년 총이자 2억 4,722만원, 20년은 1억 5,551만원입니다. 월 38만원을 더 내고 총이자 9,171만원을 아끼는 셈입니다.</p>
+        </details>
+        <details>
+          <summary>중도상환수수료는 얼마인가요?</summary>
+          <p>상품마다 다르며 통상 3년 이내 상환 시 상환금액의 0.7~1.4%입니다. 1,000만원 상환에 수수료 1%면 10만원이고, 남은 기간의 절감 이자와 비교해 판단합니다.</p>
+        </details>
+        <details>
+          <summary>계산 결과와 은행 안내 금액이 다른 이유는 무엇인가요?</summary>
+          <p>금리가 만기까지 같다고 가정하고 인지세·설정비·보증료를 제외했기 때문입니다. 변동금리는 조정 주기마다 상환액이 바뀌고, 실제 이자는 일 단위 계산과 상환일 때문에 몇천원 차이가 납니다.</p>
+        </details>
+      </section>
+
+      <div class="cta">
+        <h2>내 대출 조건으로 계산하기</h2>
+        <p>원금·금리·기간·상환방식을 넣으면 월 상환액, 총이자, 총 상환액을 방식별로 비교해 보여 줍니다.</p>
+        <a class="btn" href="https://kenso8988-seo.github.io/smart-calc-kr/#loan">대출이자 계산기 열기</a>
+        <a class="sub" href="/guides/">다른 가이드 보기</a>
+      </div>
+
+      <p class="disclaimer">이 글은 일반적인 계산 방법을 설명한 참고 자료이며 금융 자문이 아닙니다. 실제 대출 조건은 금융기관 심사와 상품 약관에 따라 달라지고, 변동금리·수수료·부대비용이 결과를 바꿉니다. 계약 전 금융기관의 상환 계획표와 약관을 확인하시기 바랍니다. 자세한 이용 조건은 <a href="/disclaimer.html">면책 고지</a>를 확인해 주세요.</p>
+
+      <nav class="related" aria-label="관련 가이드">
+        <h2>함께 보면 좋은 가이드</h2>
+        <ul>
+          <li><a href="/guides/compound-interest.html"><strong>복리·적립식 투자 수익률</strong><span>대출과 반대 방향의 복리</span></a></li>
+          <li><a href="/guides/salary-net-pay.html"><strong>연봉 실수령액 계산</strong><span>월 상환액이 소득에서 차지하는 비중</span></a></li>
+          <li><a href="/guides/severance-pay.html"><strong>퇴직금 계산과 평균임금</strong><span>퇴직 시점의 자금 계획</span></a></li>
+          <li><a href="/guides/stock-average-price.html"><strong>주식 물타기·평단가 계산법</strong><span>평균 단가를 낮추는 계산</span></a></li>
+        </ul>
+      </nav>
+
+    </article>
+  </div>
+</main>
+
+<footer class="gf">
+  <div class="wrap">
+    <div class="row">
+      <a href="/">홈</a>
+      <a href="/guides/">가이드 전체</a>
+      <a href="https://kenso8988-seo.github.io/smart-calc-kr/">스마트 계산기</a>
+      <a href="/about.html">사이트 소개</a>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/disclaimer.html">면책 고지</a>
+      <a href="/sitemap.xml">사이트맵</a>
+    </div>
+    <p>© 2026 쉽게 쓰는 디지털. 직접 조사하고 계산해 정리한 가이드입니다.</p>
+  </div>
+</footer>
+</body>
+</html>
