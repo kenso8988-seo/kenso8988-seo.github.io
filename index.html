@@ -47,6 +47,55 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://kenso8988-seo.github.io/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "계산 결과가 회사 급여명세서나 실제 납부액과 다른 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "회사는 국세청 근로소득 간이세액표로 매달 원천징수하고, 신용카드·의료비·연금계좌 같은 공제는 2월 연말정산에서 한꺼번에 정산하기 때문입니다. 상여금이 몰린 달의 원천징수와 건강보험료 보수월액 정산도 매달 금액을 흔듭니다. 몇만원 차이는 정상 범위이므로 월별 금액보다 1년 합계로 비교하는 편이 정확합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "세율과 4대보험 요율은 언제 바뀌나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "요율은 매년 바뀌고, 바뀐 내용이 확정되면 계산기와 가이드에 반영합니다. 2026년 기준 근로자 부담은 국민연금 4.75%, 건강보험 3.595%, 장기요양보험은 건강보험료의 13.14%, 고용보험 0.9%이며, 국민연금은 2026년부터 매년 0.25%포인트씩 오릅니다. 실제 급여 정산이나 신고 전에는 국세청과 4대보험 포털의 최신 고시를 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "주식 양도소득세는 누가 대상인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "국내 상장주식을 장내에서 거래하는 소액주주와 달리, 해외주식은 이익이 나면 금액이나 보유 규모와 관계없이 신고 대상입니다. 한 해 동안 판 해외주식의 이익과 손실을 통산하고 250만원을 공제한 금액에 22%(소득세 20% + 지방소득세 2%)를 적용하며, 세금이 0원이어도 이익이 있었다면 다음 해 5월에 신고해야 합니다. 손실만 있어 양도소득금액이 0이면 보통 신고 의무가 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과를 신고나 계약에 그대로 써도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "계산 결과는 공개된 요율과 가정으로 만든 참고값이며 법적·세무적·재무적 조언이 아닙니다. 실제 신고는 증권사 계산보조자료와 적용 환율, 회사 급여 규정과 간이세액표, 금융기관의 실제 금리와 수수료에 따라 달라질 수 있습니다. 신고 전에는 홈택스 신고 결과나 국세청 상담(126)을, 계약 전에는 금융기관 안내를 함께 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 금액이나 개인정보가 서버로 전송되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "계산은 방문자의 브라우저 안에서만 처리되며, 입력한 금액을 서버로 보내거나 저장하지 않습니다. 회원가입 기능이 없고 이름·전화번호 같은 개인정보도 받지 않습니다. 다만 페이지에는 광고와 접속 통계를 위한 스크립트가 포함되어 있으므로, 쿠키 사용 범위는 개인정보처리방침에서 확인할 수 있습니다."
+      }
+    }
+  ]
+}
+</script>
 <style>
   :root{
     --navy:#0f1b33; --navy-2:#17264a; --line:#24365f;
@@ -118,6 +167,25 @@
   .card .go{margin-top:14px; font-size:.88rem; font-weight:600; color:var(--blue)}
   .card .go::after{content:" →"}
 
+  /* use cases */
+  ul.uses{list-style:none; padding:0; margin:0; display:grid; gap:14px; grid-template-columns:1fr}
+  @media(min-width:760px){ ul.uses{grid-template-columns:1fr 1fr} }
+  ul.uses li{background:#fff; border:1px solid #e3e9f4; border-radius:14px; padding:18px 18px 14px}
+  ul.uses h3{margin:0 0 6px; font-size:1rem; line-height:1.45}
+  ul.uses h3 a{color:inherit; text-decoration:none; border-bottom:1px solid #c9d8f6}
+  ul.uses h3 a:hover{color:var(--blue); border-color:var(--blue)}
+  ul.uses p{margin:0 0 10px; font-size:.93rem; color:#40506b}
+  ul.uses .links{font-size:.86rem}
+  ul.uses .links a{font-weight:600; text-decoration:none}
+  ul.uses .links a:hover{text-decoration:underline}
+
+  /* faq */
+  .faq{display:grid; gap:14px; grid-template-columns:1fr}
+  .qa{background:#fff; border:1px solid #e3e9f4; border-radius:14px; padding:18px 18px 6px}
+  .qa h3{margin:0 0 6px; font-size:1rem; line-height:1.5}
+  .qa h3::before{content:"Q. "; color:var(--blue); font-weight:700}
+  .qa p{margin:0 0 12px; font-size:.94rem; color:#40506b}
+
   /* calculator list */
   ul.calcs{list-style:none; padding:0; margin:0; display:grid; gap:10px; grid-template-columns:1fr}
   @media(min-width:560px){ ul.calcs{grid-template-columns:1fr 1fr} }
@@ -169,9 +237,11 @@
       모두 회원가입 없이, 개인정보 입력 없이 쓸 수 있습니다.
     </p>
     <nav class="top" aria-label="바로가기">
+      <a href="#uses">할 수 있는 일</a>
       <a href="#calculators">계산기 7종</a>
       <a href="#guides">가이드 7편</a>
       <a href="#flow">활용 흐름</a>
+      <a href="#faq">자주 묻는 질문</a>
       <a href="#tools">함께 운영하는 것들</a>
       <a href="#about">소개·편집 원칙</a>
     </nav>
@@ -180,6 +250,48 @@
 
 <main id="main">
   <div class="wrap">
+
+    <section id="uses">
+      <h2>이 사이트에서 할 수 있는 일</h2>
+      <p class="sub">급여·투자·대출·퇴직처럼 돈이 오가는 시점에 필요한 계산을 모아 두었습니다. 아래 일곱 가지는 계산기가 실제로 쓰이는 대표적인 상황이고, 제목을 누르면 계산기가 열리며 각 항목 끝의 가이드 링크에서 그 계산이 나오는 원리를 볼 수 있습니다.</p>
+      <ul class="uses">
+        <li>
+          <h3><a href="https://kenso8988-seo.github.io/smart-calc-kr/#salary" target="_blank" rel="noopener">연봉 실수령액 — 이직·연봉 협상 전</a></h3>
+          <p>연봉 500만원 인상 제안을 받았을 때, 그 금액이 4대보험료와 소득세를 빠지고 통장에 얼마로 들어오는지 확인할 때 씁니다. 비과세 식대와 부양가족 수를 넣어 보면 소득 구간이 바뀐 해에 월 급여가 왜 달라졌는지도 가늠할 수 있습니다.</p>
+          <span class="links"><a href="/guides/salary-net-pay.html">가이드: 2026년 요율표와 연봉 4,000만원 계산 과정</a></span>
+        </li>
+        <li>
+          <h3><a href="https://kenso8988-seo.github.io/smart-calc-kr/#severance" target="_blank" rel="noopener">퇴직금 — 퇴사일을 정하기 전</a></h3>
+          <p>퇴사일을 잡기 전에 예상 퇴직금이 얼마인지 확인하거나, 이직 제안을 받았을 때 남은 근속기간의 퇴직금까지 더해 전체 보상으로 비교할 때 씁니다. 상여금이 평균임금에 들어가는 방식에 따라 금액이 달라지므로, 1년 미만·계약직·단시간 근로 기준은 가이드에서 함께 확인하는 편이 좋습니다.</p>
+          <span class="links"><a href="/guides/severance-pay.html">가이드: 평균임금과 근속연수로 보는 퇴직금</a></span>
+        </li>
+        <li>
+          <h3><a href="https://kenso8988-seo.github.io/smart-calc-kr/#avg" target="_blank" rel="noopener">주식 물타기·평단가 — 추가 매수 전</a></h3>
+          <p>주가가 내렸을 때 추가 매수를 넣기 전에, 새 평단가와 본전까지 필요한 상승률을 먼저 계산할 때 씁니다. 평단가는 내려가도 보유 손실 금액 자체는 줄지 않기 때문에, 매수 수량을 정하기 전에 계좌 비중과 현금 여력을 함께 점검하는 용도로 쓰는 편이 좋습니다.</p>
+          <span class="links"><a href="/guides/stock-average-price.html">가이드: 평단가 공식과 물타기 전 확인할 기준</a></span>
+        </li>
+        <li>
+          <h3><a href="https://kenso8988-seo.github.io/smart-calc-kr/#dividend" target="_blank" rel="noopener">배당금 — 월 배당과 생활비 계획</a></h3>
+          <p>배당수익률 4%대 종목에 1,000만원을 넣으면 세후로 한 해 얼마를 받는지 계산해 생활비 계획을 세울 때 씁니다. 배당락과 지급 시기를 함께 봐야 실제 통장에 찍히는 금액과 시점을 알 수 있습니다.</p>
+          <span class="links"><a href="/guides/dividend-income.html">가이드: 배당소득세 15.4%와 월 30만원 배당</a></span>
+        </li>
+        <li>
+          <h3><a href="https://kenso8988-seo.github.io/smart-calc-kr/#overseas" target="_blank" rel="noopener">해외주식 양도소득세 — 5월 신고 전</a></h3>
+          <p>미국 주식을 팔아 이익이 난 해에 다음 해 5월 신고 전에 예상 납부세액을 확인할 때 씁니다. 여러 종목의 이익과 손실을 합친 뒤 250만원 공제를 적용하므로, 손실 종목을 연말에 정리할지 판단하는 데에도 쓸 수 있습니다.</p>
+          <span class="links"><a href="/guides/overseas-stock-tax.html">가이드: 손익통산·환율·신고 기한 정리</a></span>
+        </li>
+        <li>
+          <h3><a href="https://kenso8988-seo.github.io/smart-calc-kr/#compound" target="_blank" rel="noopener">복리·적립식 수익률 — 목돈 계획</a></h3>
+          <p>매달 30만원씩 10년을 넣으면 얼마가 되는지처럼, 목표 금액에서 거꾸로 적립 계획을 세울 때 씁니다. 수익률을 5%·7%·10%로 바꿔 보며 가정이 결과를 얼마나 바꾸는지 확인하고, 72법칙으로 원금이 두 배가 되는 기간을 어림할 수도 있습니다.</p>
+          <span class="links"><a href="/guides/compound-interest.html">가이드: 복리 공식과 72법칙</a></span>
+        </li>
+        <li>
+          <h3><a href="https://kenso8988-seo.github.io/smart-calc-kr/#loan" target="_blank" rel="noopener">대출이자 — 전세·주택담보대출 비교</a></h3>
+          <p>전세대출이나 주택담보대출을 받기 전에 원리금균등·원금균등·만기일시 중 어느 상환방식이 내 현금흐름에 맞는지 비교할 때 씁니다. 같은 금리라도 기간과 방식에 따라 총이자가 크게 달라지므로, 월 상환액이 감당 가능한지 먼저 확인하는 용도로 쓰세요.</p>
+          <span class="links"><a href="/guides/loan-interest.html">가이드: 상환방식별 총이자 비교</a></span>
+        </li>
+      </ul>
+    </section>
 
     <section id="calculators">
       <h2>계산기 7종 — 지금 바로 계산하기</h2>
@@ -388,6 +500,33 @@
         <p>글을 쓸 때 지키는 원칙은 네 가지입니다. <strong>요율과 제도를 1차 자료에서 먼저 확인하고, 계산기 코드로 예시 숫자를 직접 뽑고, 공식과 결과를 두 번 검산하고, 반영하지 못한 항목을 결과 옆에 밝힙니다.</strong> 모든 문장은 직접 작성하며, 다른 사이트의 글을 옮겨 오지 않습니다.</p>
         <p>회원가입을 요구하지 않고, 개인정보를 받지 않으며, 결과를 과장하지 않습니다. 계산 결과는 참고용이며, 각 가이드에는 1차 자료 링크를 함께 두어 직접 확인하실 수 있게 했습니다. 사이트 운영 비용은 광고로 충당하며, 광고는 콘텐츠와 분리된 위치에만 둡니다.</p>
         <p>잘못된 계산이나 설명을 발견하면 <a href="https://easydigital-kr.blogspot.com/" target="_blank" rel="noopener">블로그</a>의 게시물 댓글로 알려 주세요. 확인 후 글과 계산기 양쪽을 고칩니다. 자세한 제작·검수 기준은 <a href="/about.html">사이트 소개와 편집 원칙</a>에 정리했습니다.</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>자주 묻는 질문</h2>
+      <p class="sub">계산기를 쓰기 전에 가장 많이 나오는 질문 다섯 가지입니다.</p>
+      <div class="faq">
+        <div class="qa">
+          <h3>계산 결과가 회사 급여명세서나 실제 납부액과 다른 이유는 무엇인가요?</h3>
+          <p>회사는 연간 세금을 12로 나누는 대신 국세청 근로소득 간이세액표로 매달 원천징수하고, 신용카드·의료비·연금계좌 같은 공제는 2월 연말정산에서 한꺼번에 정산하기 때문입니다. 상여금이 몰린 달의 원천징수와 건강보험료 보수월액 정산도 매달 금액을 흔듭니다. 몇만원 차이는 정상 범위이므로, 월별 금액보다 1년 합계로 비교하는 편이 정확합니다.</p>
+        </div>
+        <div class="qa">
+          <h3>세율과 4대보험 요율은 언제 바뀌나요?</h3>
+          <p>요율은 매년 바뀌고, 바뀐 내용이 확정되면 계산기와 가이드에 반영합니다. 2026년 기준 근로자 부담은 국민연금 4.75%, 건강보험 3.595%, 장기요양보험은 건강보험료의 13.14%, 고용보험 0.9%이며, 국민연금은 2026년부터 매년 0.25%포인트씩 오릅니다. 페이지마다 적용한 기준 연도를 적어 두었으니, 실제 급여 정산이나 신고 전에는 국세청과 4대보험 포털의 최신 고시를 확인해 주세요.</p>
+        </div>
+        <div class="qa">
+          <h3>주식 양도소득세는 누가 대상인가요?</h3>
+          <p>국내 상장주식을 장내에서 거래하는 소액주주와 달리, 해외주식은 이익이 나면 금액이나 보유 규모와 관계없이 신고 대상입니다. 한 해 동안 판 해외주식의 이익과 손실을 통산하고 250만원을 공제한 금액에 22%(소득세 20% + 지방소득세 2%)를 적용하며, 세금이 0원이어도 이익이 있었다면 다음 해 5월에 신고해야 합니다. 손실만 있어 양도소득금액이 0이면 보통 신고 의무가 없습니다.</p>
+        </div>
+        <div class="qa">
+          <h3>계산 결과를 신고나 계약에 그대로 써도 되나요?</h3>
+          <p>계산 결과는 공개된 요율과 가정으로 만든 참고값이며 법적·세무적·재무적 조언이 아닙니다. 실제 신고는 증권사 계산보조자료와 적용 환율, 회사 급여 규정과 간이세액표, 금융기관의 실제 금리와 수수료에 따라 달라질 수 있습니다. 신고 전에는 홈택스 신고 결과나 국세청 상담(126)을, 계약 전에는 금융기관 안내를 함께 확인해 주세요. 자세한 이용 조건은 <a href="/disclaimer.html">면책 고지</a>에 정리해 두었습니다.</p>
+        </div>
+        <div class="qa">
+          <h3>입력한 금액이나 개인정보가 서버로 전송되나요?</h3>
+          <p>계산은 방문자의 브라우저 안에서만 처리되며, 입력한 금액을 서버로 보내거나 저장하지 않습니다. 회원가입 기능이 없고 이름·전화번호 같은 개인정보도 받지 않습니다. 다만 페이지에는 광고와 접속 통계를 위한 스크립트가 포함되어 있으므로, 쿠키 사용 범위는 <a href="/privacy.html">개인정보처리방침</a>에서 확인할 수 있습니다.</p>
+        </div>
       </div>
     </section>
 
